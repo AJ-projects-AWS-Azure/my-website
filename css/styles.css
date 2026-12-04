@@ -333,3 +333,8 @@ section{padding:92px 0}.section-head{max-width:700px;margin-bottom:38px}.section
     animation-delay: -6s !important;
   }
 }
+
+.brand span strong {
+  color: #62e6ff;
+  font-weight: 900;
+}
