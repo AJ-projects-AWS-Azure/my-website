@@ -302,3 +302,23 @@ section{padding:92px 0}.section-head{max-width:700px;margin-bottom:38px}.section
 /* Local project image assets for the animated engineering orbit */
 .orbit-photo-one { background-image: url("../assets/devops-cloud-infinity.webp"); }
 .orbit-photo-two { background-image: url("../assets/ai-cloud-infrastructure.webp"); }
+
+/* MOBILE BUTTON EFFECTS */
+@media (hover: none) and (pointer: coarse) {
+  .btn:active,
+  .nav-cta:active {
+    transform: scale(0.97);
+    box-shadow: 0 0 30px #25baff80;
+  }
+
+  .btn:active:after {
+    transform: translateX(120%);
+  }
+}
+
+/* MOBILE TICKER ANIMATION */
+@media (max-width: 720px) {
+  .ticker-track {
+    animation: marquee 40s linear infinite !important;
+  }
+}
